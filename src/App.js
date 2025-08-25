@@ -15,7 +15,7 @@ function App() {
           "https://geektrust.s3-ap-southeast-1.amazonaws.com/adminui-problem/members.json"
         );
         if (!response.ok) {
-          throw new Error("Network response was not ok");
+          throw new Error("/failed to fetch data/i");
         }
         const data = await response.json();
         setEmployees(data);
