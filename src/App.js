@@ -20,6 +20,7 @@ function App() {
         const data = await response.json();
         setEmployees(data);
       } catch (err) {
+        alert(`Error:${err.message}`);
         setError(err);
       } finally {
         setLoading(false);
