@@ -1,38 +1,92 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+   .container {
+            width: 100%;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            padding: 20px;
+            text-align: center;
+            color: rgb(19, 18, 18);
+            margin-bottom: 20px;
+            font-weight: 600;
+            font-size: 2rem;
+            font-family:'Times New Roman', Times, serif
+          }
+          
+          /* Heading style */
+          
+          /* Table styles */
+          .employee-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+          }
+          
+          .employee-table thead tr {
+            background-color: #2e7d32; /* A vibrant green to match the image */
+            color: white;
+            text-transform: uppercase;
+            font-size: 1rem;
+            font-weight: 600;
+          }
+          
+          .employee-table th, .employee-table td {
+            padding: 15px;
+            text-align: center;
+            font-size:1.5rem;
+          }
+          
+          .employee-table tbody tr {
+            transition: background-color 0.2s ease-in-out;
+          }
+          
+          .employee-table tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+          }
+          
+          .employee-table tbody tr:hover {
+            background-color: #f1f1f1;
+          }
+          
+          /* Pagination navigation */
+          .pagination-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+          }
+          
+          .pagination-nav button {
+            padding: 15px 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background-color: green;
+            color: #f5f3f3;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+          }
+          
+          .pagination-nav button:hover:not(:disabled) {
+            background-color: #e9e9e9;
+            border-color: #ccc;
+            transform: translateY(-2px);
+          }
+          
+          .pagination-nav button.active {
+            background-color: #2e7d32;
+            color: white;
+            border-color: #2e7d32;
+            font-weight: 600;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+          }
+          
+          .pagination-nav button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+          }
